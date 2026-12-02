@@ -6657,3 +6657,35 @@
 2026-12-01 16:24:36 | INFO     | predict |   h+22  2026-12-01 21:00  ->  26.88 C
 2026-12-01 16:24:36 | INFO     | predict |   h+23  2026-12-01 22:00  ->  26.43 C
 2026-12-01 16:24:36 | INFO     | predict |   h+24  2026-12-01 23:00  ->  25.95 C
+2026-12-02 21:51:05 | INFO     | predict | Project root : /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-
+2026-12-02 21:51:05 | INFO     | predict | Loading model  -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/models/best_model.keras
+2026-12-02 21:51:05 | INFO     | predict | Loading scaler -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/models/scaler_params.pkl
+2026-12-02 21:51:05 | INFO     | predict | Reading CSV -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/data/processed/final_weather.csv
+2026-12-02 21:51:05 | INFO     | predict | Last known timestamp : 2026-12-01 23:00
+2026-12-02 21:51:05 | INFO     | predict | Input window         : 168 rows  (7 days)
+2026-12-02 21:51:05 | INFO     | predict | Forecast saved -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/data/Forecast/forecast.json
+2026-12-02 21:51:05 | INFO     | predict | ── 24-Hour Temperature Forecast ──
+2026-12-02 21:51:05 | INFO     | predict |   h+01  2026-12-02 00:00  ->  24.14 C
+2026-12-02 21:51:05 | INFO     | predict |   h+02  2026-12-02 01:00  ->  23.72 C
+2026-12-02 21:51:05 | INFO     | predict |   h+03  2026-12-02 02:00  ->  23.36 C
+2026-12-02 21:51:05 | INFO     | predict |   h+04  2026-12-02 03:00  ->  23.07 C
+2026-12-02 21:51:05 | INFO     | predict |   h+05  2026-12-02 04:00  ->  22.83 C
+2026-12-02 21:51:05 | INFO     | predict |   h+06  2026-12-02 05:00  ->  22.50 C
+2026-12-02 21:51:05 | INFO     | predict |   h+07  2026-12-02 06:00  ->  22.24 C
+2026-12-02 21:51:05 | INFO     | predict |   h+08  2026-12-02 07:00  ->  22.70 C
+2026-12-02 21:51:05 | INFO     | predict |   h+09  2026-12-02 08:00  ->  24.65 C
+2026-12-02 21:51:05 | INFO     | predict |   h+10  2026-12-02 09:00  ->  27.23 C
+2026-12-02 21:51:05 | INFO     | predict |   h+11  2026-12-02 10:00  ->  29.71 C
+2026-12-02 21:51:05 | INFO     | predict |   h+12  2026-12-02 11:00  ->  31.53 C
+2026-12-02 21:51:05 | INFO     | predict |   h+13  2026-12-02 12:00  ->  32.47 C
+2026-12-02 21:51:05 | INFO     | predict |   h+14  2026-12-02 13:00  ->  32.73 C
+2026-12-02 21:51:05 | INFO     | predict |   h+15  2026-12-02 14:00  ->  32.32 C
+2026-12-02 21:51:05 | INFO     | predict |   h+16  2026-12-02 15:00  ->  31.83 C
+2026-12-02 21:51:05 | INFO     | predict |   h+17  2026-12-02 16:00  ->  30.68 C
+2026-12-02 21:51:05 | INFO     | predict |   h+18  2026-12-02 17:00  ->  29.41 C
+2026-12-02 21:51:05 | INFO     | predict |   h+19  2026-12-02 18:00  ->  28.18 C
+2026-12-02 21:51:05 | INFO     | predict |   h+20  2026-12-02 19:00  ->  27.32 C
+2026-12-02 21:51:05 | INFO     | predict |   h+21  2026-12-02 20:00  ->  26.95 C
+2026-12-02 21:51:05 | INFO     | predict |   h+22  2026-12-02 21:00  ->  26.19 C
+2026-12-02 21:51:05 | INFO     | predict |   h+23  2026-12-02 22:00  ->  25.64 C
+2026-12-02 21:51:05 | INFO     | predict |   h+24  2026-12-02 23:00  ->  25.06 C
