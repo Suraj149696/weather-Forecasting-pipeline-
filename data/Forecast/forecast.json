@@ -1,128 +1,128 @@
 {
-    "generated_at": "2026-12-26 06:25",
-    "base_datetime": "2026-12-25 23:00",
+    "generated_at": "2026-12-27 06:15",
+    "base_datetime": "2026-12-26 23:00",
     "unit": "C",
     "forecast_hours": 24,
     "forecast": [
         {
             "horizon": "h+01",
-            "datetime": "2026-12-26 00:00",
-            "temperature_C": 22.56
+            "datetime": "2026-12-27 00:00",
+            "temperature_C": 21.31
         },
         {
             "horizon": "h+02",
-            "datetime": "2026-12-26 01:00",
-            "temperature_C": 22.28
+            "datetime": "2026-12-27 01:00",
+            "temperature_C": 20.99
         },
         {
             "horizon": "h+03",
-            "datetime": "2026-12-26 02:00",
-            "temperature_C": 21.99
+            "datetime": "2026-12-27 02:00",
+            "temperature_C": 20.67
         },
         {
             "horizon": "h+04",
-            "datetime": "2026-12-26 03:00",
-            "temperature_C": 21.77
+            "datetime": "2026-12-27 03:00",
+            "temperature_C": 20.4
         },
         {
             "horizon": "h+05",
-            "datetime": "2026-12-26 04:00",
-            "temperature_C": 21.62
+            "datetime": "2026-12-27 04:00",
+            "temperature_C": 20.32
         },
         {
             "horizon": "h+06",
-            "datetime": "2026-12-26 05:00",
-            "temperature_C": 21.37
+            "datetime": "2026-12-27 05:00",
+            "temperature_C": 20.1
         },
         {
             "horizon": "h+07",
-            "datetime": "2026-12-26 06:00",
-            "temperature_C": 21.19
+            "datetime": "2026-12-27 06:00",
+            "temperature_C": 19.92
         },
         {
             "horizon": "h+08",
-            "datetime": "2026-12-26 07:00",
-            "temperature_C": 21.58
+            "datetime": "2026-12-27 07:00",
+            "temperature_C": 20.19
         },
         {
             "horizon": "h+09",
-            "datetime": "2026-12-26 08:00",
-            "temperature_C": 23.15
+            "datetime": "2026-12-27 08:00",
+            "temperature_C": 21.63
         },
         {
             "horizon": "h+10",
-            "datetime": "2026-12-26 09:00",
-            "temperature_C": 25.16
+            "datetime": "2026-12-27 09:00",
+            "temperature_C": 23.54
         },
         {
             "horizon": "h+11",
-            "datetime": "2026-12-26 10:00",
-            "temperature_C": 27.3
+            "datetime": "2026-12-27 10:00",
+            "temperature_C": 25.5
         },
         {
             "horizon": "h+12",
-            "datetime": "2026-12-26 11:00",
-            "temperature_C": 28.74
-        },
-        {
-            "horizon": "h+13",
-            "datetime": "2026-12-26 12:00",
-            "temperature_C": 29.45
-        },
-        {
-            "horizon": "h+14",
-            "datetime": "2026-12-26 13:00",
-            "temperature_C": 29.59
-        },
-        {
-            "horizon": "h+15",
-            "datetime": "2026-12-26 14:00",
-            "temperature_C": 29.3
-        },
-        {
-            "horizon": "h+16",
-            "datetime": "2026-12-26 15:00",
-            "temperature_C": 28.91
-        },
-        {
-            "horizon": "h+17",
-            "datetime": "2026-12-26 16:00",
-            "temperature_C": 27.99
-        },
-        {
-            "horizon": "h+18",
-            "datetime": "2026-12-26 17:00",
+            "datetime": "2026-12-27 11:00",
             "temperature_C": 27.04
         },
         {
+            "horizon": "h+13",
+            "datetime": "2026-12-27 12:00",
+            "temperature_C": 27.93
+        },
+        {
+            "horizon": "h+14",
+            "datetime": "2026-12-27 13:00",
+            "temperature_C": 28.17
+        },
+        {
+            "horizon": "h+15",
+            "datetime": "2026-12-27 14:00",
+            "temperature_C": 27.91
+        },
+        {
+            "horizon": "h+16",
+            "datetime": "2026-12-27 15:00",
+            "temperature_C": 27.52
+        },
+        {
+            "horizon": "h+17",
+            "datetime": "2026-12-27 16:00",
+            "temperature_C": 26.62
+        },
+        {
+            "horizon": "h+18",
+            "datetime": "2026-12-27 17:00",
+            "temperature_C": 25.81
+        },
+        {
             "horizon": "h+19",
-            "datetime": "2026-12-26 18:00",
-            "temperature_C": 25.99
+            "datetime": "2026-12-27 18:00",
+            "temperature_C": 24.76
         },
         {
             "horizon": "h+20",
-            "datetime": "2026-12-26 19:00",
-            "temperature_C": 25.34
+            "datetime": "2026-12-27 19:00",
+            "temperature_C": 24.16
         },
         {
             "horizon": "h+21",
-            "datetime": "2026-12-26 20:00",
-            "temperature_C": 24.92
+            "datetime": "2026-12-27 20:00",
+            "temperature_C": 23.76
         },
         {
             "horizon": "h+22",
-            "datetime": "2026-12-26 21:00",
-            "temperature_C": 24.49
+            "datetime": "2026-12-27 21:00",
+            "temperature_C": 23.3
         },
         {
             "horizon": "h+23",
-            "datetime": "2026-12-26 22:00",
-            "temperature_C": 24.03
+            "datetime": "2026-12-27 22:00",
+            "temperature_C": 22.72
         },
         {
             "horizon": "h+24",
-            "datetime": "2026-12-26 23:00",
-            "temperature_C": 23.58
+            "datetime": "2026-12-27 23:00",
+            "temperature_C": 22.3
         }
     ]
 }
