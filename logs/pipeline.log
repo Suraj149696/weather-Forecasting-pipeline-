@@ -7617,3 +7617,35 @@
 2027-01-01 07:26:42 | INFO     | predict |   h+22  2027-01-01 21:00  ->  26.33 C
 2027-01-01 07:26:42 | INFO     | predict |   h+23  2027-01-01 22:00  ->  25.84 C
 2027-01-01 07:26:42 | INFO     | predict |   h+24  2027-01-01 23:00  ->  25.25 C
+2027-01-02 06:55:23 | INFO     | predict | Project root : /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-
+2027-01-02 06:55:23 | INFO     | predict | Loading model  -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/models/best_model.keras
+2027-01-02 06:55:24 | INFO     | predict | Loading scaler -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/models/scaler_params.pkl
+2027-01-02 06:55:24 | INFO     | predict | Reading CSV -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/data/processed/final_weather.csv
+2027-01-02 06:55:24 | INFO     | predict | Last known timestamp : 2027-01-01 23:00
+2027-01-02 06:55:24 | INFO     | predict | Input window         : 168 rows  (7 days)
+2027-01-02 06:55:24 | INFO     | predict | Forecast saved -> /home/runner/work/weather-Forecasting-pipeline-/weather-Forecasting-pipeline-/data/Forecast/forecast.json
+2027-01-02 06:55:24 | INFO     | predict | ── 24-Hour Temperature Forecast ──
+2027-01-02 06:55:24 | INFO     | predict |   h+01  2027-01-02 00:00  ->  24.97 C
+2027-01-02 06:55:24 | INFO     | predict |   h+02  2027-01-02 01:00  ->  24.60 C
+2027-01-02 06:55:24 | INFO     | predict |   h+03  2027-01-02 02:00  ->  24.30 C
+2027-01-02 06:55:24 | INFO     | predict |   h+04  2027-01-02 03:00  ->  24.26 C
+2027-01-02 06:55:24 | INFO     | predict |   h+05  2027-01-02 04:00  ->  23.96 C
+2027-01-02 06:55:24 | INFO     | predict |   h+06  2027-01-02 05:00  ->  23.66 C
+2027-01-02 06:55:24 | INFO     | predict |   h+07  2027-01-02 06:00  ->  23.31 C
+2027-01-02 06:55:24 | INFO     | predict |   h+08  2027-01-02 07:00  ->  24.08 C
+2027-01-02 06:55:24 | INFO     | predict |   h+09  2027-01-02 08:00  ->  26.35 C
+2027-01-02 06:55:24 | INFO     | predict |   h+10  2027-01-02 09:00  ->  29.27 C
+2027-01-02 06:55:24 | INFO     | predict |   h+11  2027-01-02 10:00  ->  31.55 C
+2027-01-02 06:55:24 | INFO     | predict |   h+12  2027-01-02 11:00  ->  32.80 C
+2027-01-02 06:55:24 | INFO     | predict |   h+13  2027-01-02 12:00  ->  33.17 C
+2027-01-02 06:55:24 | INFO     | predict |   h+14  2027-01-02 13:00  ->  32.89 C
+2027-01-02 06:55:24 | INFO     | predict |   h+15  2027-01-02 14:00  ->  32.44 C
+2027-01-02 06:55:24 | INFO     | predict |   h+16  2027-01-02 15:00  ->  31.69 C
+2027-01-02 06:55:24 | INFO     | predict |   h+17  2027-01-02 16:00  ->  30.47 C
+2027-01-02 06:55:24 | INFO     | predict |   h+18  2027-01-02 17:00  ->  29.03 C
+2027-01-02 06:55:24 | INFO     | predict |   h+19  2027-01-02 18:00  ->  27.82 C
+2027-01-02 06:55:24 | INFO     | predict |   h+20  2027-01-02 19:00  ->  27.03 C
+2027-01-02 06:55:24 | INFO     | predict |   h+21  2027-01-02 20:00  ->  26.87 C
+2027-01-02 06:55:24 | INFO     | predict |   h+22  2027-01-02 21:00  ->  26.09 C
+2027-01-02 06:55:24 | INFO     | predict |   h+23  2027-01-02 22:00  ->  25.78 C
+2027-01-02 06:55:24 | INFO     | predict |   h+24  2027-01-02 23:00  ->  25.27 C
